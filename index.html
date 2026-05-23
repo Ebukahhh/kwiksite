@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>KWIKSITES | Web Design &amp; Development Agency</title>
+  <meta name="description" content="Strategic websites built to deliver real results. KWIKSITES is a digital design & development agency creating strategy-driven digital solutions."/>
+  
+  <!-- Favicon / Theme -->
+  <meta name="theme-color" content="#080b11"/>
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/styles.css"/>
+</head>
+<body>
+  <!-- Stars background vector effect -->
+  <div class="stars-bg" aria-hidden="true"></div>
+
+  <!-- Header Navigation -->
+  <header class="navbar" id="mainHeader">
+    <nav class="nav-container container" aria-label="Main Navigation">
+      <a class="logo" href="#" id="brandLogo">
+        KWIKSITES<span class="logo-dot">.</span>
+      </a>
+      
+      <div class="nav-links" id="desktopNavLinks">
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#services">Services</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle Light/Dark Theme">
+          <span class="material-symbols-outlined">light_mode</span>
+        </button>
+        <button class="btn btn-secondary" id="navTalkBtn" style="padding: 10px 20px;">
+          Let's Talk
+          <span class="material-symbols-outlined">arrow_forward</span>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button class="mobile-toggle-btn" id="mobileMenuBtn" aria-label="Toggle Mobile Menu" aria-expanded="false">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Overlay Navigation -->
+  <div class="mobile-nav" id="mobileNavMenu" aria-hidden="true">
+    <a class="mobile-nav-link" href="#work">Work</a>
+    <a class="mobile-nav-link" href="#services">Services</a>
+    <a class="mobile-nav-link" href="#about">About</a>
+    <a class="mobile-nav-link" href="#contact">Contact</a>
+  </div>
+
+  <!-- Main Content Areas -->
+  <main id="mainContent">
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container">
+        <div class="grid hero-grid">
+          <!-- Text Content -->
+          <div class="hero-text">
+            <div class="tagline-container">
+              <div class="tagline-line" aria-hidden="true"></div>
+              <span class="tagline-text">Available for New Projects</span>
+            </div>
+            <h1 class="hero-title">
+              Strategic Websites.<br/><span class="text-gradient">Real Results.</span>
+            </h1>
+            <p class="hero-desc">
+              Your work matters. Your website should too. We're a digital agency that builds strategy-driven websites for bold companies, from redesigns to ongoing optimization that keeps them working.
+            </p>
+            <div class="btn-group">
+              <button class="btn btn-primary" id="heroCtaPrimary">
+                Let's Talk
+                <span class="material-symbols-outlined">arrow_forward</span>
+              </button>
+              <button class="btn btn-secondary" id="heroCtaSecondary">
+                See Our Work
+                <span class="material-symbols-outlined">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Interactive 3D Sphere Area -->
+          <div class="hero-visual">
+            <div class="sphere-canvas-container" id="sphereContainer">
+              <canvas id="sphereCanvas"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Logo Cloud Section -->
+    <section class="logo-cloud" id="partners">
+      <div class="container">
+        <p class="logo-cloud-title">Trusted By Forward-Thinking Brands</p>
+        <div class="logo-grid">
+          <img alt="Client Logo 1" class="client-logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbLL_EAW7Ir2_TW2ox3BF2q3BAufkmgD0OTW_Fp-Y5MLqqhs0hXM4VnNXT29WTnoKnVG64YC9HAPulYhXmpMYQbB88EWOUTTLRMT9CYNxvlZ_v4eS3Vbvgrc_NYcKmvz3bveb8ndJohv64y7-F6nssm6b6ptYDUbgf2c3mq2_wjcK8nKiMpg7Sm_O2zuaD8TIYA7IKfvDPWsL2kXEPVMPYbgjulbn78E-gzWFCtdWsQzRv267o5nh61DTrh5F4Omyw07PEuZntFLk"/>
+          <img alt="Client Logo 2" class="client-logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT4GXlaXexHJ1yP4cJYjdtCvKv5iem_pzdNE016HHUcxoZrPhao8DgAuExP5qdGqg8svZzulTOEri8izgAwVjPIZjIdWeWwy3UD-eG_HUIGCoz_O4GkjQqhp1AUYwevLl4WIbX6OK6W_guQs1ErqHiC4vIo7E3diXALlz6mdYFRNx4J-8ojz38Iz40EbJKHOFME0QxUdiKeqvcCB8TDHc5yrJGWEQPRWcgnW3dYOj79przwtk4jBH3YnuA2iGwHc113_0D8z11CJE"/>
+          <img alt="Client Logo 3" class="client-logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1-H7FO0s_cLT1Ijs0x5bhrsifF4F2DFs__ZOzWdAWxecoJfzaLJQPQpeyfyEg7IRe0SuvyNk68PYyBv_qQghdYShQdZx7HhP-isujQm7isYBd3fGY0_0RxNJGBYWiaQbYruHnL4xECIvqZwu-vXQyxqP3_zBi9Zjk--e8ChOUZ8KIu_wP3TuIoO27H9q0dLNze3rhL-KE66a5z8hPD0VvcIlRtvn125j5W18ApSZ5e9E2eNn3AWsHSp66m0_Dhzk3wctQy2xbtkY"/>
+          <img alt="Client Logo 4" class="client-logo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzsURAvX7vRMWkXarW6tuHQIe_L9N5e8rVlC3X3KjCDmocO__rKveoPOyuNIZDcB2Fixlr0ZzfB8gOusdWMsbkSeVYVKOcT14iCwERxc-HjEHtC8KNZyw4uFdwJIhz0Jmjo3NMzEEHjSfAO5HlMmAt5ufPnEaPfpuXAfvQ5hiIJwXRArXDDEGdjLfDghfWQhkHo13aBW5V4MyOmhv2c7tHElWsHk26mYhcOZdhI0DVOsTSYLvyZkKv0w0PotcHnWkDJVgN_QuHNeg"/>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Design Solutions That Elevate Your Brand</h2>
+          <p>From strategy to execution, we provide tailored digital services that help brands stand out and create meaningful connections.</p>
+        </div>
+        <div class="grid grid-md-3 services-grid">
+          <!-- Card 1 -->
+          <article class="service-card reveal" id="serviceCard1">
+            <div class="service-number" aria-hidden="true">01</div>
+            <h3 class="service-title">Strategy</h3>
+            <p class="service-desc">We align your digital presence with your business goals, ensuring every pixel serves a purpose and drives measurable results.</p>
+          </article>
+          <!-- Card 2 -->
+          <article class="service-card reveal" id="serviceCard2">
+            <div class="service-number" aria-hidden="true">02</div>
+            <h3 class="service-title">Design</h3>
+            <p class="service-desc">Creating intuitive, visually striking user interfaces that reflect your brand identity and provide seamless digital experiences.</p>
+          </article>
+          <!-- Card 3 -->
+          <article class="service-card reveal" id="serviceCard3">
+            <div class="service-number" aria-hidden="true">03</div>
+            <h3 class="service-title">Development</h3>
+            <p class="service-desc">Robust, scalable, and lightning-fast web development using modern frameworks to bring the vision to life reliably.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Work Gallery Section -->
+    <section class="work-section" id="work">
+      <div class="container">
+        <div class="work-header reveal">
+          <div>
+            <h2>Selected Work</h2>
+            <p>A curated showcase of our recent high-impact digital projects.</p>
+          </div>
+          <button class="btn btn-secondary" id="workViewAllBtn">
+            View All Projects
+          </button>
+        </div>
+        
+        <div class="work-grid">
+          <!-- Project 1 (Large Card) -->
+          <div class="work-card work-large reveal" id="projectCard1">
+            <img alt="Sleek, dark-themed dashboard interface design" class="work-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ_ihAcK7Igi_5iPXYR-v7EuHQRn4pNB5RdVQH4EV65io-SL1qr0OlAQWx38nNdNdQgbT_n2h7QbdqUUciYb-C_IpnDposFuLjiGTno9AKJHp08IvQZtYJMhYhkeUVpRyIjeou4_CzyBaOFK0idprOtoZT-hjy1DRRfm9y66J0IA1D9fT9nUxexo4tWXy_VCHef48Nxin9tT9q4gq2iOPgy8bDMb93kVYpYbA_Tx5fsbhCtdkywQG_aMONw6MlPq1UmUCO0Dp4yR0"/>
+            <div class="work-overlay">
+              <span class="work-tag">E-Commerce</span>
+              <h3 class="work-title">Fintech Dashboard Refactor</h3>
+            </div>
+          </div>
+          <!-- Project 2 -->
+          <div class="work-card reveal" id="projectCard2">
+            <img alt="Minimalist mobile app interface showcase" class="work-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuTOdDpEs_kuzHbDvqgp6FnmnOgl-IKG7yvQ6s2y2OU2MxT3zbpT0XWFI4AQbpNAcUHTAl3T2wxWSyvLCFzjzVMMN0hpqL5HhjJOG3BeR6X2ZTCbYp6Wfk4liqlK9ADLyE8kFs7lpOk1egWD5xQAvoC2Sb6-gJW-KoSBKOZdfaX9Qf3DwbIoE1UbdEGn7rGQMb0SGHnKQoQQlfecO5AOMNIAT593bJqSs-e4g3NRJzYVIhR52msZWVgffHtiX96cpu2yahFviVP-w"/>
+            <div class="work-overlay">
+              <span class="work-tag">Fintech</span>
+              <h3 class="work-title">Aura Banking App</h3>
+            </div>
+          </div>
+          <!-- Project 3 -->
+          <div class="work-card reveal" id="projectCard3">
+            <img alt="Abstract 3D architectural rendering" class="work-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBARwVXt7QewoGUznVWTXGTEDhhN65K_rJNBIVPZAxezvi6iqxc51kwkPwnX5P3k1PEK3CbSfCW0QshNzWYbi8P1RfI_9JjCrreiJQcwcr2G4RK8ElgzkD-8rv0tUVcJ71c2o4cG-wIU5ztY3SG8BHrMPuw7tTyL7no7DqsORb70CwI6viDOe_x4Z539JhVBz-LySVNVUa22ry6drKjp3djxln8t8r7e7X39rn_yFiX996f8XUCfVsWkBlYQ7ZNf2i2e1u40IkQSfE"/>
+            <div class="work-overlay">
+              <span class="work-tag">Architecture</span>
+              <h3 class="work-title">Nexus Architecture</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="about">
+      <div class="cta-bg" aria-hidden="true">
+        <div class="cta-circle"></div>
+        <div class="cta-circle"></div>
+        <div class="cta-circle"></div>
+        <div class="cta-circle"></div>
+        <div class="cta-glow"></div>
+      </div>
+      <div class="container cta-container reveal">
+        <h2 class="cta-title">Your next website should<br/><span class="text-gradient">transform your business.</span></h2>
+        <p class="cta-desc">We bring years of strategic expertise to every project. Let's discuss how we can help you grow.</p>
+        <button class="btn btn-primary" id="ctaTalkBtn">
+          Let's Talk
+          <span class="material-symbols-outlined">arrow_forward</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="grid grid-cols-12 footer-grid">
+        <div class="footer-brand" style="grid-column: span 12; justify-self: start;">
+          <a class="logo" href="#" id="footerLogo">
+            KWIKSITES<span class="logo-dot">.</span>
+          </a>
+          <p class="footer-desc">
+            Handcrafted digital experiences designed to move businesses forward.<br/>
+            <a class="footer-email" href="mailto:hello@kwiksites.com" id="footerContactEmail">hello@kwiksites.com</a>
+          </p>
+        </div>
+        
+        <div class="footer-links" style="grid-column: span 12;">
+          <a class="footer-link" href="#work">Work</a>
+          <a class="footer-link" href="#services">Services</a>
+          <a class="footer-link" href="#about">About</a>
+          <a class="footer-link" href="#contact">Contact</a>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 KWIKSITES. All rights reserved.</p>
+        <a class="footer-privacy" href="#" id="footerPrivacyLink">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="/app.js"></script>
+</body>
+</html>
